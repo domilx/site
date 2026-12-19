@@ -1,13 +1,11 @@
-# domidev
+# domidev.net
 
-The engineering portfolio of Domenico Valentino: software, embedded systems,
-robotics, and audio. The site highlights OverCue, FIRST Robotics, Kaskaraa
-Instruments and a working 6502 computer, alongside McGill and Apple experience.
-A fully static one-pager built with Next.js (`output: "export"`).
+Domenico Valentino’s portfolio. Next.js exports the site as static HTML.
 
 ## Develop
 
 ```bash
+npm ci
 npm run dev
 ```
 
@@ -19,11 +17,14 @@ npm run build
 
 The exported site lands in `out/`.
 
+Run `node --test tests/field.test.mjs` with Node 22.18 or newer to check the ASCII grid, pointer interaction and wave cycle.
+
 ## Portfolio content
 
-- Project summaries and contribution details: `components/promo-grid.tsx`
-- Education, Apple and teaching experience: `components/about-section.tsx`
-- Intro and CV links: `components/hero.tsx`
+- Projects and public links: `components/work.tsx`
+- About, contact and CV links: `app/page.tsx`
+- Intro and motion controls: `components/hero.tsx`
+- ASCII animation: `lib/field.ts`. Move the pointer to shift the waves or tap to send a pulse. The waves compress into a pointer-responsive strip on scroll. Pausing or using reduced motion keeps the art in the intro.
 - Downloadable CVs: `public/cv/`
 - Search and social metadata: `app/layout.tsx`
 
@@ -49,5 +50,4 @@ Updating a CV means replacing its PDF in `public/cv/`.
 }
 ```
 
-3. Commit and push. Newest entry first: the top of the list feeds the
-   "Now playing" ticker.
+3. Place the newest entry first. The section is hidden while the list is empty.

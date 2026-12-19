@@ -1,39 +1,26 @@
 import "./globals.css";
 import type { Metadata } from "next";
-import { Cormorant_Garamond } from "next/font/google";
+import { GeistMono } from "geist/font/mono";
 
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["300", "400"],
-  style: ["normal", "italic"],
-  variable: "--font-cormorant",
-});
+const title = "Domenico Valentino";
+const description =
+  "I build machines for pathology labs and write firmware for DJ gear. Computer engineering at McGill, Montréal.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://domidev.net"),
   alternates: { canonical: "/" },
-  title: {
-    default: "Domenico Valentino | Software, Embedded Systems & Robotics",
-    template: "%s · Domenico Valentino",
-  },
-  description:
-    "McGill Computer Engineering student building software for DJ equipment, competition robots and lab instruments. OverCue, FIRST Robotics and Kaskaraa Instruments.",
+  title,
+  description,
   openGraph: {
-    title: "Domenico Valentino | Software, Embedded Systems & Robotics",
-    description:
-      "Software for DJ equipment, robots and lab instruments. McGill Computer Engineering. Montréal.",
-    url: "https://domidev.net",
+    title,
+    description,
+    url: "/",
     type: "website",
     images: [
-      {
-        url: "/social-preview.png",
-        width: 1200,
-        height: 630,
-        alt: "Domenico Valentino. Software for DJ equipment, robots and lab instruments.",
-      },
+      { url: "/social-preview.png", width: 1200, height: 630, alt: title },
     ],
   },
-  twitter: { card: "summary_large_image" },
+  twitter: { card: "summary_large_image", title, description },
 };
 
 export default function RootLayout({
@@ -42,7 +29,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={cormorant.variable}>
+    <html lang="en" className={GeistMono.className}>
       <body>{children}</body>
     </html>
   );
