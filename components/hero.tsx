@@ -214,7 +214,8 @@ export default function Hero() {
       </div>
       <div className="intro">
         <p>
-          I build machines for pathology labs and write firmware for DJ gear.
+          I build machines for pathology labs, firmware for DJ gear and a lot in
+          between.
         </p>
         <a href="#work" className="down" aria-label="See selected work">
           ↓

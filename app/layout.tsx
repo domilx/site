@@ -4,7 +4,7 @@ import { GeistMono } from "geist/font/mono";
 
 const title = "Domenico Valentino";
 const description =
-  "I build machines for pathology labs and write firmware for DJ gear. Computer engineering at McGill, Montréal.";
+  "I build machines for pathology labs, firmware for DJ gear and anything else that sounds hard or cool. Computer engineering at McGill, Montréal.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://domidev.net"),

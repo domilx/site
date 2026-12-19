@@ -22,6 +22,11 @@ const projects = [
     ],
   },
   {
+    title: "Boot to donut",
+    text: "I wrote a tiny kernel that boots straight into a spinning 3D donut. It runs on ARM64 and x86-64, where my own bootloader reads it off a FAT disk. There’s no GPU, so I wrote the triangle drawing too.",
+    links: [["Source", "https://github.com/domilx/boot-to-donut"]],
+  },
+  {
     title: "6502 computer",
     text: "I wired up a computer around a 6502, wrote a program in assembly and burned it onto a ROM.",
     links: [],
